@@ -1,0 +1,55 @@
+Specification Drive Development (SDD)
+
+1) 	nodeJS should be installed befor you install gemini CLI
+	because 'npm' package is required which is present in nodejs
+
+	Download from:  https://nodejs.org/en/download
+	(to check if nodjs is installed type: node -v (this will give version of nodjs that will
+	also mean that nodjs is already installed)
+
+
+2) Install gemini CLI and Qwen CLI
+	open CMD (DOS Prompt) and install the following:
+	     npm install -g @google/gemini-cli
+
+
+
+	
+2) install specifyplus with 
+	# Install the framework
+	pip install specifyplus
+
+	# Verify installation
+	specifyplus --version
+
+URL:  https://ai-native.panaversity.org/docs/SDD-RI-Fundamentals/spec-kit-plus-hands-on/installation-and-setup
+
+
+
+3) Create a project 
+	specifyplus init new-book
+   	cd new-book 
+
+4) open it in IDE like 
+	code .
+
+
+5) the above command will open MS VS code
+
+6)  Open terminal from 'view' menu
+	
+6a) initialize gemini 
+	gemini -m gemini-2.5-flash
+
+
+7) push inital project to github (create an empty repository on github and copy the url)
+8) prompt for gemini (Prompt: please push the inital projet to github use this url https://github.com/M-Ali/TestingDec2025)
+9) you might need to do a couple of 'yes once' in gemini
+10) gemini will let you know once your rep is commited on github
+11) After that we will write the constitutin which is global in nature for the project and 
+	(https://ai-native.panaversity.org/docs/SDD-RI-Fundamentals/spec-kit-plus-hands-on/constitution-phase)
+	for this example we can copy it from the above link.
+
+
+12 CREATING A CALCULATOR
+	
