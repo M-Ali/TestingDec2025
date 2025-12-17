@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- English (Academic Style, Formal) + Academic databases (e.g., ERIC, JSTOR, Google Scholar), peer-reviewed journals, educational research platforms, reputable industry reports. (001-ai-k12-efficiency)
+- Research notes, drafts, and source materials stored locally and on cloud storage (e.g., Google Drive, OneDrive) for accessibility and backup. Reference management software (e.g., Zotero, Mendeley) for citation management. (001-ai-k12-efficiency)
+
+## Recent Changes
+- 001-ai-k12-efficiency: Added English (Academic Style, Formal) + Academic databases (e.g., ERIC, JSTOR, Google Scholar), peer-reviewed journals, educational research platforms, reputable industry reports.
